@@ -3,3 +3,8 @@ then after you opened vs code studio use live srver(reccomneded) or anything els
 and enjoy
 
 DOSENT CONTINE VIRUISES
+
+oh and dont forget to use https://roadmap.sh/projects/basic-html-website
+or just surch up roadmap.sh
+
+synbu
